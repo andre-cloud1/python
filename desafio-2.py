@@ -1,0 +1,5 @@
+print("Bem-vindo(a)! Vamos fazer uma entrevista rapida.")
+nome = input("Qual é o seu nome? ")
+aprender = input("Qual area voce quer aprender?")
+disponibilidade = input("Qual sua disponibilidade (manha/tarde/noite)? ")
+nivel = input("Qual seu nivel de conhecimento (iniciante/intermediario/avancado)? ")
