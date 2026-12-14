@@ -3,3 +3,6 @@ nome = input("Qual é o seu nome? ")
 aprender = input("Qual area voce quer aprender?")
 disponibilidade = input("Qual sua disponibilidade (manha/tarde/noite)? ")
 nivel = input("Qual seu nivel de conhecimento (iniciante/intermediario/avancado)? ")
+
+
+https://traveling-joke-f36.notion.site/TIFC1-PF-1-2-Desafios-extras-10min-3b5d0185397880339fa4fc7965452cb0
