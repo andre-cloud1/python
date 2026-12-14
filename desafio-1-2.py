@@ -15,3 +15,6 @@ Proximos passos:
 - Validar usuario no cadastro
 - Redefinir senha e testar login
 - Registrar solucao no ticket
+
+
+https://traveling-joke-f36.notion.site/TIFC1-PF-1-1-Desafios-extras-3b5d0185397880c28f14f0ede9f4c4ba
