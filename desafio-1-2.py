@@ -1,20 +1,17 @@
-=============================
-TICKET DE ATENDIMENTO
-=============================
-ID: 2026-0812
-Solicitante: Generation Brasil
-Categoria: Acesso / Login
-Prioridade: Alta
-Status: Aberto
------------------------------
-Descricao:
-Nao consigo acessar o sistema.
-Aparece "senha invalida" mesmo com a senha correta.
------------------------------
-Proximos passos:
-- Validar usuario no cadastro
-- Redefinir senha e testar login
-- Registrar solucao no ticket
-
-
-https://traveling-joke-f36.notion.site/TIFC1-PF-1-1-Desafios-extras-3b5d0185397880c28f14f0ede9f4c4ba
+print("=============================")
+print("TICKET DE ATENDIMENTO")
+print("=============================")
+print("ID: 2026-0812")
+print("Solicitante: Generation Brasil")
+print("Categoria: Acesso / Login")
+print("Prioridade: Alta")
+print("Status: Aberto")
+print("-----------------------------")
+print("Descricao:")
+print("Nao consigo acessar o sistema.")
+print("Aparece \"senha invalida\" mesmo com a senha correta.")
+print("-----------------------------")
+print("Proximos passos:")
+print("- Validar usuario no cadastro")
+print("- Redefinir senha e testar login")
+print("- Registrar solucao no ticket")
