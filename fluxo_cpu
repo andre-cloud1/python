@@ -1,0 +1,10 @@
+cpu = 85
+
+if cpu >= 90:
+    print("Crítico: escalar instância imediatamente")
+elif cpu >= 75:
+    print("Alerta: monitorar consumo")
+elif cpu >= 50:
+    print("Normal: operação estável")
+else:
+    print("Ocioso: baixo consumo")
